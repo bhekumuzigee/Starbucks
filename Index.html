@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starbucks Exclusive Reward</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #ffffff;
+      background: linear-gradient(135deg, #1e3932, #2d5c4d, #3d7f65);
+      background-size: 400% 400%;
+      animation: gradientFlow 18s ease infinite;
+      text-align: center;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      margin-top: 3rem;
+      font-size: 2.8rem;
+      text-shadow: 0 0 12px rgba(0,0,0,0.35);
+      animation: fadeInDown 1.3s ease-out forwards;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-35px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .subtext {
+      font-size: 1.15rem;
+      opacity: 0.9;
+      margin-top: 1rem;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 25px rgba(0,0,0,0.25);
+      padding: 2.2rem;
+      max-width: 470px;
+      margin: 2.7rem auto;
+      animation: floatCard 5s ease-in-out infinite;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #ffffff, #e8f3eb);
+      color: #1e3932;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.25rem;
+      padding: 16px 34px;
+      border-radius: 10px;
+      margin-top: 1.7rem;
+      transition: all 0.3s ease;
+      animation: pulse 2.2s infinite, bounce 2.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0px rgba(255,255,255,0.4); }
+      50% { box-shadow: 0 0 20px rgba(255,255,255,0.85); }
+      100% { box-shadow: 0 0 0px rgba(255,255,255,0.4); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .cta-button:hover {
+      transform: scale(1.07);
+      background-position: right center;
+    }
+
+    .footer {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      margin-top: 3rem;
+      padding-bottom: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>☕ Unlock Your Starbucks Reward!</h1>
+  <p class="subtext">Treat yourself to something special. Follow the steps to claim your exclusive Starbucks bonus.</p>
+
+  <div class="card">
+    <p>Get your reward instantly by tapping the button below and completing the quick steps.</p>
+    <a href="https://rewarduplevel.com/aff_c?offer_id=1741&aff_id=75211&source=Kinggee" 
+       target="_blank" 
+       class="cta-button">Claim My Starbucks Reward</a>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 Starbucks Rewards Offer | All rights reserved.</p>
+  </div>
+
+</body>
+</html>
